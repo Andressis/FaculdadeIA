@@ -1,0 +1,400 @@
+﻿CO_MUNICIPIO,NO_MUNICIPIO,PC1,PC2,grupo,persona
+4100103,Abatiá,1.5486,-1.8208,1,Defasagem de idade
+4100202,Adrianópolis,-2.4123,0.1664,0,Fluxo regular
+4100301,Agudos do Sul,2.6384,5.3421,2,Reprovação e abandono no fim da trajetória
+4100400,Almirante Tamandaré,2.3498,-0.9841,1,Defasagem de idade
+4100459,Altamira do Paraná,-1.7768,-0.6852,0,Fluxo regular
+4100509,Altônia,0.3107,-0.9334,1,Defasagem de idade
+4100608,Alto Paraná,2.0651,-0.7912,1,Defasagem de idade
+4100707,Alto Piquiri,-1.1812,-0.0562,0,Fluxo regular
+4100806,Alvorada do Sul,1.0242,0.7716,1,Defasagem de idade
+4100905,Amaporã,3.7374,-0.8977,1,Defasagem de idade
+4101002,Ampére,-1.5225,-0.419,0,Fluxo regular
+4101051,Anahy,-2.1349,1.5983,0,Fluxo regular
+4101101,Andirá,-1.0485,-0.8763,0,Fluxo regular
+4101150,Ângulo,-0.5357,1.0742,0,Fluxo regular
+4101200,Antonina,5.0848,-0.9627,1,Defasagem de idade
+4101309,Antônio Olinto,0.2168,0.8219,0,Fluxo regular
+4101408,Apucarana,-0.1251,3.1706,2,Reprovação e abandono no fim da trajetória
+4101507,Arapongas,-1.4842,-0.0711,0,Fluxo regular
+4101606,Arapoti,-0.16,-1.0508,0,Fluxo regular
+4101655,Arapuã,0.456,-1.3778,1,Defasagem de idade
+4101705,Araruna,1.326,-1.3719,1,Defasagem de idade
+4101804,Araucária,0.8997,1.3184,2,Reprovação e abandono no fim da trajetória
+4101853,Ariranha do Ivaí,-1.3081,-0.7196,0,Fluxo regular
+4101903,Assaí,1.1615,-0.5061,1,Defasagem de idade
+4102000,Assis Chateaubriand,-0.9205,1.7417,0,Fluxo regular
+4102109,Astorga,-2.5485,0.4652,0,Fluxo regular
+4102208,Atalaia,-0.5718,1.0643,0,Fluxo regular
+4102307,Balsa Nova,1.3695,-0.4604,1,Defasagem de idade
+4102406,Bandeirantes,2.0541,1.7104,2,Reprovação e abandono no fim da trajetória
+4102505,Barbosa Ferraz,-1.0042,-0.6651,0,Fluxo regular
+4102604,Barracão,-1.4563,0.4452,0,Fluxo regular
+4102703,Barra do Jacaré,-1.0502,-0.8967,0,Fluxo regular
+4102752,Bela Vista da Caroba,-1.3499,-0.8803,0,Fluxo regular
+4102802,Bela Vista do Paraíso,2.0858,-1.8453,1,Defasagem de idade
+4102901,Bituruna,1.0451,5.3344,2,Reprovação e abandono no fim da trajetória
+4103008,Boa Esperança,-1.2615,1.2505,0,Fluxo regular
+4103024,Boa Esperança do Iguaçu,-2.7188,-0.3916,0,Fluxo regular
+4103040,Boa Ventura de São Roque,1.4649,-1.6899,1,Defasagem de idade
+4103057,Boa Vista da Aparecida,-2.7239,-0.2834,0,Fluxo regular
+4103107,Bocaiúva do Sul,2.8738,-1.8223,1,Defasagem de idade
+4103156,Bom Jesus do Sul,-2.0908,-0.4599,0,Fluxo regular
+4103206,Bom Sucesso,2.505,-0.029,1,Defasagem de idade
+4103222,Bom Sucesso do Sul,-2.846,0.4322,0,Fluxo regular
+4103305,Borrazópolis,-1.4659,-0.4942,0,Fluxo regular
+4103354,Braganey,-1.1954,2.5365,2,Reprovação e abandono no fim da trajetória
+4103370,Brasilândia do Sul,-0.8589,-0.7915,0,Fluxo regular
+4103404,Cafeara,-0.4182,0.2943,0,Fluxo regular
+4103453,Cafelândia,-1.0572,0.219,0,Fluxo regular
+4103479,Cafezal do Sul,-0.1556,2.0264,2,Reprovação e abandono no fim da trajetória
+4103503,Califórnia,-0.2673,0.1025,0,Fluxo regular
+4103602,Cambará,0.6878,-1.4845,1,Defasagem de idade
+4103701,Cambé,2.0729,-0.6917,1,Defasagem de idade
+4103800,Cambira,1.5566,0.5181,1,Defasagem de idade
+4103909,Campina da Lagoa,1.6793,-0.2971,1,Defasagem de idade
+4103958,Campina do Simão,2.9799,-1.831,1,Defasagem de idade
+4104006,Campina Grande do Sul,1.227,-0.7849,1,Defasagem de idade
+4104055,Campo Bonito,0.6599,-0.0433,1,Defasagem de idade
+4104105,Campo do Tenente,2.0131,4.1424,2,Reprovação e abandono no fim da trajetória
+4104204,Campo Largo,0.6849,1.1685,2,Reprovação e abandono no fim da trajetória
+4104253,Campo Magro,0.523,-0.7525,1,Defasagem de idade
+4104303,Campo Mourão,1.9405,-0.8027,1,Defasagem de idade
+4104402,Cândido de Abreu,1.9206,-1.8926,1,Defasagem de idade
+4104428,Candói,-0.1763,0.0899,0,Fluxo regular
+4104451,Cantagalo,-0.2029,1.2214,0,Fluxo regular
+4104501,Capanema,-0.4784,0.644,0,Fluxo regular
+4104600,Capitão Leônidas Marques,-0.7472,2.1931,2,Reprovação e abandono no fim da trajetória
+4104659,Carambeí,-0.7738,2.7309,2,Reprovação e abandono no fim da trajetória
+4104709,Carlópolis,-0.7614,-0.9336,0,Fluxo regular
+4104808,Cascavel,-0.9492,2.7223,2,Reprovação e abandono no fim da trajetória
+4104907,Castro,-1.3026,1.1343,0,Fluxo regular
+4105003,Catanduvas,-1.51,0.5614,0,Fluxo regular
+4105102,Centenário do Sul,-1.806,-0.5503,0,Fluxo regular
+4105201,Cerro Azul,0.9963,4.6565,2,Reprovação e abandono no fim da trajetória
+4105300,Céu Azul,-1.2025,1.184,0,Fluxo regular
+4105409,Chopinzinho,-1.306,0.0881,0,Fluxo regular
+4105508,Cianorte,-0.556,-0.6162,0,Fluxo regular
+4105607,Cidade Gaúcha,0.4364,-0.1383,1,Defasagem de idade
+4105706,Clevelândia,-0.6384,0.1101,0,Fluxo regular
+4105805,Colombo,3.2005,-0.9218,1,Defasagem de idade
+4105904,Colorado,-0.1987,1.4269,2,Reprovação e abandono no fim da trajetória
+4106001,Congonhinhas,2.5678,1.4354,2,Reprovação e abandono no fim da trajetória
+4106100,Conselheiro Mairinck,-1.0307,-0.497,0,Fluxo regular
+4106209,Contenda,1.8354,0.2494,1,Defasagem de idade
+4106308,Corbélia,-0.696,1.0596,0,Fluxo regular
+4106407,Cornélio Procópio,3.284,3.0683,2,Reprovação e abandono no fim da trajetória
+4106456,Coronel Domingos Soares,-0.3173,-0.2397,0,Fluxo regular
+4106506,Coronel Vivida,-1.6205,0.0489,0,Fluxo regular
+4106555,Corumbataí do Sul,1.2235,-1.711,1,Defasagem de idade
+4106571,Cruzeiro do Iguaçu,0.3708,-1.3642,1,Defasagem de idade
+4106605,Cruzeiro do Oeste,-1.4496,-0.4234,0,Fluxo regular
+4106704,Cruzeiro do Sul,-1.1872,-0.8638,0,Fluxo regular
+4106803,Cruz Machado,-0.7477,0.2771,0,Fluxo regular
+4106852,Cruzmaltina,2.1943,-1.9414,1,Defasagem de idade
+4106902,Curitiba,-1.2436,1.3412,0,Fluxo regular
+4107009,Curiúva,-0.1336,-0.8922,0,Fluxo regular
+4107108,Diamante do Norte,0.9977,0.1171,1,Defasagem de idade
+4107124,Diamante do Sul,0.076,-0.4981,0,Fluxo regular
+4107157,Diamante D'Oeste,-0.6632,-0.918,0,Fluxo regular
+4107207,Dois Vizinhos,-1.459,0.6348,0,Fluxo regular
+4107256,Douradina,-2.1116,-0.48,0,Fluxo regular
+4107306,Doutor Camargo,-1.6659,-0.6471,0,Fluxo regular
+4107405,Enéas Marques,-2.1382,-0.1515,0,Fluxo regular
+4107504,Engenheiro Beltrão,-1.1894,0.1171,0,Fluxo regular
+4107520,Esperança Nova,0.4307,-1.2906,1,Defasagem de idade
+4107538,Entre Rios do Oeste,-1.5162,-0.7237,0,Fluxo regular
+4107546,Espigão Alto do Iguaçu,1.5631,-1.6242,1,Defasagem de idade
+4107553,Farol,0.4001,-0.4167,1,Defasagem de idade
+4107603,Faxinal,-0.9976,-0.8475,0,Fluxo regular
+4107652,Fazenda Rio Grande,0.5701,3.4055,2,Reprovação e abandono no fim da trajetória
+4107702,Fênix,-1.0173,0.4407,0,Fluxo regular
+4107736,Fernandes Pinheiro,-1.2049,2.1231,0,Fluxo regular
+4107751,Figueira,-0.5799,-0.7495,0,Fluxo regular
+4107801,Floraí,0.0691,-0.8011,1,Defasagem de idade
+4107850,Flor da Serra do Sul,-2.7507,0.1751,0,Fluxo regular
+4107900,Floresta,-0.4306,0.0316,0,Fluxo regular
+4108007,Florestópolis,0.0599,-1.1871,1,Defasagem de idade
+4108106,Flórida,0.0439,-0.4438,0,Fluxo regular
+4108205,Formosa do Oeste,-1.7758,0.0789,0,Fluxo regular
+4108304,Foz do Iguaçu,0.7761,0.5556,1,Defasagem de idade
+4108320,Francisco Alves,2.4169,-1.9899,1,Defasagem de idade
+4108403,Francisco Beltrão,-1.7999,0.6904,0,Fluxo regular
+4108452,Foz do Jordão,2.8605,-2.1788,1,Defasagem de idade
+4108502,General Carneiro,0.8075,0.9249,2,Reprovação e abandono no fim da trajetória
+4108551,Godoy Moreira,-1.8266,-0.6136,0,Fluxo regular
+4108601,Goioerê,2.1754,-0.3224,1,Defasagem de idade
+4108650,Goioxim,-0.578,-1.0651,0,Fluxo regular
+4108700,Grandes Rios,2.8522,-2.096,1,Defasagem de idade
+4108809,Guaíra,0.4556,-0.6854,1,Defasagem de idade
+4108908,Guairaçá,2.3444,-0.2134,1,Defasagem de idade
+4108957,Guamiranga,-1.8261,-0.6041,0,Fluxo regular
+4109005,Guapirama,0.1362,-0.7745,0,Fluxo regular
+4109104,Guaporema,-1.5581,-0.8048,0,Fluxo regular
+4109203,Guaraci,0.6282,-1.4033,1,Defasagem de idade
+4109302,Guaraniaçu,-0.4436,-0.6128,0,Fluxo regular
+4109401,Guarapuava,0.1551,0.5009,0,Fluxo regular
+4109500,Guaraqueçaba,5.1185,0.8574,1,Defasagem de idade
+4109609,Guaratuba,3.3979,2.0795,2,Reprovação e abandono no fim da trajetória
+4109658,Honório Serpa,-1.6542,-0.1414,0,Fluxo regular
+4109708,Ibaiti,-0.3867,-0.6531,0,Fluxo regular
+4109757,Ibema,2.6776,-0.644,1,Defasagem de idade
+4109807,Ibiporã,1.7151,0.1191,1,Defasagem de idade
+4109906,Icaraíma,0.0115,-1.1218,0,Fluxo regular
+4110003,Iguaraçu,0.1536,1.4103,2,Reprovação e abandono no fim da trajetória
+4110052,Iguatu,-2.3505,0.6394,0,Fluxo regular
+4110078,Imbaú,-1.1353,0.4061,0,Fluxo regular
+4110102,Imbituva,1.1133,1.2577,2,Reprovação e abandono no fim da trajetória
+4110201,Inácio Martins,2.9323,1.6707,2,Reprovação e abandono no fim da trajetória
+4110300,Inajá,-0.2086,-1.1031,0,Fluxo regular
+4110409,Indianópolis,0.7951,0.1477,1,Defasagem de idade
+4110508,Ipiranga,1.4408,0.242,1,Defasagem de idade
+4110607,Iporã,1.2909,-0.1039,1,Defasagem de idade
+4110656,Iracema do Oeste,0.5344,0.8877,0,Fluxo regular
+4110706,Irati,-0.6598,1.6007,0,Fluxo regular
+4110805,Iretama,1.4408,-1.7343,1,Defasagem de idade
+4110904,Itaguajé,-1.2135,-0.7674,0,Fluxo regular
+4110953,Itaipulândia,-0.6696,-0.6887,0,Fluxo regular
+4111001,Itambaracá,0.7243,-1.2064,1,Defasagem de idade
+4111100,Itambé,0.3946,-0.3252,1,Defasagem de idade
+4111209,Itapejara d'Oeste,-1.6368,0.7702,0,Fluxo regular
+4111258,Itaperuçu,2.4897,-1.7516,1,Defasagem de idade
+4111308,Itaúna do Sul,1.9449,-0.6646,1,Defasagem de idade
+4111407,Ivaí,-2.5891,0.1409,0,Fluxo regular
+4111506,Ivaiporã,-0.5362,-0.1057,0,Fluxo regular
+4111555,Ivaté,-2.3192,-0.4635,0,Fluxo regular
+4111605,Ivatuba,-0.9173,-0.8955,0,Fluxo regular
+4111704,Jaboti,0.1037,-1.4004,1,Defasagem de idade
+4111803,Jacarezinho,0.5259,0.3989,1,Defasagem de idade
+4111902,Jaguapitã,4.2407,2.834,2,Reprovação e abandono no fim da trajetória
+4112009,Jaguariaíva,-2.6301,-0.0213,0,Fluxo regular
+4112108,Jandaia do Sul,-0.6104,-1.086,0,Fluxo regular
+4112207,Janiópolis,-0.9585,0.4063,0,Fluxo regular
+4112306,Japira,-0.8781,-0.895,0,Fluxo regular
+4112405,Japurá,-2.296,0.3795,0,Fluxo regular
+4112504,Jardim Alegre,-1.5019,-0.5519,0,Fluxo regular
+4112603,Jardim Olinda,0.4857,-1.2022,1,Defasagem de idade
+4112702,Jataizinho,2.0232,-0.1162,1,Defasagem de idade
+4112751,Jesuítas,-0.1987,-1.1339,0,Fluxo regular
+4112801,Joaquim Távora,2.0013,-1.9989,1,Defasagem de idade
+4112900,Jundiaí do Sul,0.0306,-1.389,1,Defasagem de idade
+4112959,Juranda,0.2019,0.8374,0,Fluxo regular
+4113007,Jussara,0.3096,1.773,2,Reprovação e abandono no fim da trajetória
+4113106,Kaloré,-0.2974,-1.205,0,Fluxo regular
+4113205,Lapa,-0.0387,1.0088,0,Fluxo regular
+4113254,Laranjal,0.9373,-1.5258,1,Defasagem de idade
+4113304,Laranjeiras do Sul,3.2514,1.6063,2,Reprovação e abandono no fim da trajetória
+4113403,Leópolis,0.7929,1.0766,2,Reprovação e abandono no fim da trajetória
+4113429,Lidianópolis,-2.4018,-0.5459,0,Fluxo regular
+4113452,Lindoeste,-0.3572,2.8259,2,Reprovação e abandono no fim da trajetória
+4113502,Loanda,1.8964,-0.1949,1,Defasagem de idade
+4113601,Lobato,-0.6698,-0.0152,0,Fluxo regular
+4113700,Londrina,0.3456,0.9781,2,Reprovação e abandono no fim da trajetória
+4113734,Luiziana,3.0659,-0.8503,1,Defasagem de idade
+4113759,Lunardelli,-2.2402,-0.4402,0,Fluxo regular
+4113809,Lupionópolis,1.1073,-0.502,1,Defasagem de idade
+4113908,Mallet,-2.6577,0.2471,0,Fluxo regular
+4114005,Mamborê,-0.5583,-0.0886,0,Fluxo regular
+4114104,Mandaguaçu,-0.4977,1.0966,0,Fluxo regular
+4114203,Mandaguari,-1.385,0.3559,0,Fluxo regular
+4114302,Mandirituba,-0.789,1.446,0,Fluxo regular
+4114351,Manfrinópolis,-2.8482,-0.2705,0,Fluxo regular
+4114401,Mangueirinha,-0.4567,-0.6356,0,Fluxo regular
+4114500,Manoel Ribas,2.4106,-0.8102,1,Defasagem de idade
+4114609,Marechal Cândido Rondon,0.1446,-1.1751,1,Defasagem de idade
+4114708,Maria Helena,2.2813,-0.0886,1,Defasagem de idade
+4114807,Marialva,0.282,1.1229,2,Reprovação e abandono no fim da trajetória
+4114906,Marilândia do Sul,0.4257,0.336,0,Fluxo regular
+4115002,Marilena,-0.0195,0.2746,0,Fluxo regular
+4115101,Mariluz,0.9429,-0.8396,1,Defasagem de idade
+4115200,Maringá,0.6416,1.1455,2,Reprovação e abandono no fim da trajetória
+4115309,Mariópolis,-1.022,1.2935,0,Fluxo regular
+4115358,Maripá,0.2265,-1.3129,1,Defasagem de idade
+4115408,Marmeleiro,-2.8841,-0.1499,0,Fluxo regular
+4115457,Marquinho,-1.5257,-0.8522,0,Fluxo regular
+4115507,Marumbi,2.1287,0.021,1,Defasagem de idade
+4115606,Matelândia,-1.7162,-0.4511,0,Fluxo regular
+4115705,Matinhos,0.7931,0.7987,2,Reprovação e abandono no fim da trajetória
+4115739,Mato Rico,-1.176,-0.8735,0,Fluxo regular
+4115754,Mauá da Serra,2.9045,0.4363,1,Defasagem de idade
+4115804,Medianeira,-0.4299,-0.565,0,Fluxo regular
+4115853,Mercedes,-1.7004,0.8668,0,Fluxo regular
+4115903,Mirador,-0.9749,-0.8288,0,Fluxo regular
+4116000,Miraselva,3.9405,-1.2588,1,Defasagem de idade
+4116059,Missal,-1.6662,0.7994,0,Fluxo regular
+4116109,Moreira Sales,0.5881,0.9345,0,Fluxo regular
+4116208,Morretes,5.1032,2.7791,2,Reprovação e abandono no fim da trajetória
+4116307,Munhoz de Melo,0.8077,2.0102,2,Reprovação e abandono no fim da trajetória
+4116406,Nossa Senhora das Graças,0.9845,0.1901,1,Defasagem de idade
+4116505,Nova Aliança do Ivaí,-0.4292,-1.0068,0,Fluxo regular
+4116604,Nova América da Colina,-0.4626,-1.0426,0,Fluxo regular
+4116703,Nova Aurora,-1.2254,0.9341,0,Fluxo regular
+4116802,Nova Cantu,0.8488,-1.199,1,Defasagem de idade
+4116901,Nova Esperança,-0.7256,-0.0408,0,Fluxo regular
+4116950,Nova Esperança do Sudoeste,-2.4412,0.4224,0,Fluxo regular
+4117008,Nova Fátima,1.1095,2.7753,2,Reprovação e abandono no fim da trajetória
+4117057,Nova Laranjeiras,1.5173,-1.1675,1,Defasagem de idade
+4117107,Nova Londrina,0.4176,-0.1781,1,Defasagem de idade
+4117206,Nova Olímpia,0.0639,2.8061,2,Reprovação e abandono no fim da trajetória
+4117214,Nova Santa Bárbara,1.1077,-1.039,1,Defasagem de idade
+4117222,Nova Santa Rosa,-1.8698,-0.5766,0,Fluxo regular
+4117255,Nova Prata do Iguaçu,-0.274,-1.1815,0,Fluxo regular
+4117271,Nova Tebas,-0.9339,-1.0364,0,Fluxo regular
+4117297,Novo Itacolomi,-1.9824,-0.5021,0,Fluxo regular
+4117305,Ortigueira,-0.9551,-0.1425,0,Fluxo regular
+4117404,Ourizona,1.4559,2.9087,2,Reprovação e abandono no fim da trajetória
+4117453,Ouro Verde do Oeste,-1.83,-0.5679,0,Fluxo regular
+4117503,Paiçandu,2.5892,0.9238,2,Reprovação e abandono no fim da trajetória
+4117602,Palmas,0.6298,0.7326,2,Reprovação e abandono no fim da trajetória
+4117701,Palmeira,0.7102,0.1548,1,Defasagem de idade
+4117800,Palmital,0.1242,-0.6868,1,Defasagem de idade
+4117909,Palotina,-1.5693,-0.7302,0,Fluxo regular
+4118006,Paraíso do Norte,-0.1105,-0.6524,0,Fluxo regular
+4118105,Paranacity,-0.4366,1.0188,0,Fluxo regular
+4118204,Paranaguá,2.6975,2.5519,2,Reprovação e abandono no fim da trajetória
+4118303,Paranapoema,-2.275,-0.5406,0,Fluxo regular
+4118402,Paranavaí,-0.3016,0.6362,0,Fluxo regular
+4118451,Pato Bragado,-1.0311,-0.7998,0,Fluxo regular
+4118501,Pato Branco,-0.7474,1.7836,0,Fluxo regular
+4118600,Paula Freitas,2.3697,0.8745,2,Reprovação e abandono no fim da trajetória
+4118709,Paulo Frontin,0.5631,-0.9249,1,Defasagem de idade
+4118808,Peabiru,0.6405,-0.9493,1,Defasagem de idade
+4118857,Perobal,-0.9708,-0.9336,0,Fluxo regular
+4118907,Pérola,-1.2421,-0.1469,0,Fluxo regular
+4119004,Pérola d'Oeste,-0.9045,0.2095,0,Fluxo regular
+4119103,Piên,-0.8778,0.0981,0,Fluxo regular
+4119152,Pinhais,-0.4442,0.1414,0,Fluxo regular
+4119202,Pinhalão,-0.0217,-1.0353,0,Fluxo regular
+4119251,Pinhal de São Bento,-2.6884,-0.2977,0,Fluxo regular
+4119301,Pinhão,0.141,-0.3918,0,Fluxo regular
+4119400,Piraí do Sul,-1.7102,-0.2625,0,Fluxo regular
+4119509,Piraquara,0.4192,-0.3067,1,Defasagem de idade
+4119608,Pitanga,-1.5381,-0.294,0,Fluxo regular
+4119657,Pitangueiras,-0.6445,0.7983,0,Fluxo regular
+4119707,Planaltina do Paraná,2.3978,-0.8127,1,Defasagem de idade
+4119806,Planalto,-1.7244,0.7826,0,Fluxo regular
+4119905,Ponta Grossa,-1.5788,2.4316,0,Fluxo regular
+4119954,Pontal do Paraná,2.7663,0.5705,1,Defasagem de idade
+4120002,Porecatu,-1.9201,-0.5417,0,Fluxo regular
+4120101,Porto Amazonas,0.3488,-0.5169,1,Defasagem de idade
+4120150,Porto Barreiro,-1.4193,0.0709,0,Fluxo regular
+4120200,Porto Rico,2.0465,-0.6106,1,Defasagem de idade
+4120309,Porto Vitória,-0.3829,-0.4802,0,Fluxo regular
+4120333,Prado Ferreira,2.5636,-0.4044,1,Defasagem de idade
+4120358,Pranchita,-0.9251,0.2637,0,Fluxo regular
+4120408,Presidente Castelo Branco,-1.2693,1.24,0,Fluxo regular
+4120507,Primeiro de Maio,1.9223,2.5109,2,Reprovação e abandono no fim da trajetória
+4120606,Prudentópolis,-1.3884,0.4948,0,Fluxo regular
+4120655,Quarto Centenário,0.0039,0.3441,0,Fluxo regular
+4120705,Quatiguá,0.1787,-1.0483,1,Defasagem de idade
+4120804,Quatro Barras,1.824,-0.4893,1,Defasagem de idade
+4120853,Quatro Pontes,-1.0543,-0.1815,0,Fluxo regular
+4120903,Quedas do Iguaçu,0.2345,-0.958,1,Defasagem de idade
+4121000,Querência do Norte,4.2826,-1.1237,1,Defasagem de idade
+4121109,Quinta do Sol,1.0232,-0.8467,1,Defasagem de idade
+4121208,Quitandinha,-1.6109,-0.0773,0,Fluxo regular
+4121257,Ramilândia,-0.2965,-0.4144,0,Fluxo regular
+4121307,Rancho Alegre,1.6993,0.5411,1,Defasagem de idade
+4121356,Rancho Alegre D'Oeste,0.1174,-1.1709,1,Defasagem de idade
+4121406,Realeza,-1.184,-0.5778,0,Fluxo regular
+4121505,Rebouças,-0.7185,0.7684,0,Fluxo regular
+4121604,Renascença,-2.9198,0.0372,0,Fluxo regular
+4121703,Reserva,-1.3957,-0.5412,0,Fluxo regular
+4121752,Reserva do Iguaçu,0.4963,-0.1559,1,Defasagem de idade
+4121802,Ribeirão Claro,-1.6406,-0.2173,0,Fluxo regular
+4121901,Ribeirão do Pinhal,0.259,-1.4097,1,Defasagem de idade
+4122008,Rio Azul,-1.3237,0.991,0,Fluxo regular
+4122107,Rio Bom,-2.3627,-0.4371,0,Fluxo regular
+4122156,Rio Bonito do Iguaçu,0.0642,-0.6094,0,Fluxo regular
+4122172,Rio Branco do Ivaí,-0.3097,-0.6891,0,Fluxo regular
+4122206,Rio Branco do Sul,-1.2307,-0.1207,0,Fluxo regular
+4122305,Rio Negro,-1.1883,1.3168,0,Fluxo regular
+4122404,Rolândia,0.7088,-0.4622,1,Defasagem de idade
+4122503,Roncador,-2.0452,-0.0942,0,Fluxo regular
+4122602,Rondon,-0.2504,-0.3954,0,Fluxo regular
+4122651,Rosário do Ivaí,-1.4367,-0.7183,0,Fluxo regular
+4122701,Sabáudia,-0.8781,-0.853,0,Fluxo regular
+4122800,Salgado Filho,-2.191,1.8244,0,Fluxo regular
+4122909,Salto do Itararé,-2.2317,-0.4449,0,Fluxo regular
+4123006,Salto do Lontra,-1.5907,-0.3852,0,Fluxo regular
+4123105,Santa Amélia,1.3975,1.1548,2,Reprovação e abandono no fim da trajetória
+4123204,Santa Cecília do Pavão,-0.3721,-1.0874,0,Fluxo regular
+4123303,Santa Cruz de Monte Castelo,2.8423,-0.0938,1,Defasagem de idade
+4123402,Santa Fé,-2.3123,0.39,0,Fluxo regular
+4123501,Santa Helena,-0.9195,-0.6174,0,Fluxo regular
+4123600,Santa Inês,-1.9117,-0.7092,0,Fluxo regular
+4123709,Santa Isabel do Ivaí,1.4987,-0.704,1,Defasagem de idade
+4123808,Santa Izabel do Oeste,-1.5421,-0.6536,0,Fluxo regular
+4123824,Santa Lúcia,-0.1591,0.8749,0,Fluxo regular
+4123857,Santa Maria do Oeste,-0.4549,-1.0776,0,Fluxo regular
+4123907,Santa Mariana,5.0056,2.1576,2,Reprovação e abandono no fim da trajetória
+4123956,Santa Mônica,0.4949,-1.3161,1,Defasagem de idade
+4124004,Santana do Itararé,-0.3615,-0.9132,0,Fluxo regular
+4124020,Santa Tereza do Oeste,0.018,0.9425,0,Fluxo regular
+4124053,Santa Terezinha de Itaipu,-0.9109,1.7011,0,Fluxo regular
+4124103,Santo Antônio da Platina,2.1651,-1.6888,1,Defasagem de idade
+4124202,Santo Antônio do Caiuá,2.022,-0.5543,1,Defasagem de idade
+4124301,Santo Antônio do Paraíso,0.0852,-1.188,1,Defasagem de idade
+4124400,Santo Antônio do Sudoeste,0.2955,1.8579,2,Reprovação e abandono no fim da trajetória
+4124509,Santo Inácio,0.2204,-1.3781,1,Defasagem de idade
+4124608,São Carlos do Ivaí,0.3518,-0.2826,1,Defasagem de idade
+4124707,São Jerônimo da Serra,0.836,2.0327,2,Reprovação e abandono no fim da trajetória
+4124806,São João,-1.1843,0.7429,0,Fluxo regular
+4124905,São João do Caiuá,2.1635,-1.8215,1,Defasagem de idade
+4125001,São João do Ivaí,-0.5458,-0.8328,0,Fluxo regular
+4125100,São João do Triunfo,0.7403,2.6739,2,Reprovação e abandono no fim da trajetória
+4125209,São Jorge d'Oeste,-2.2976,0.917,0,Fluxo regular
+4125308,São Jorge do Ivaí,-1.5426,1.4456,0,Fluxo regular
+4125357,São Jorge do Patrocínio,-2.162,-0.4701,0,Fluxo regular
+4125407,São José da Boa Vista,-1.4978,-0.6865,0,Fluxo regular
+4125456,São José das Palmeiras,0.6062,-1.3505,1,Defasagem de idade
+4125506,São José dos Pinhais,2.0131,1.8095,2,Reprovação e abandono no fim da trajetória
+4125555,São Manoel do Paraná,-2.0245,-0.5757,0,Fluxo regular
+4125605,São Mateus do Sul,-0.1805,0.7226,0,Fluxo regular
+4125704,São Miguel do Iguaçu,0.7209,0.0435,1,Defasagem de idade
+4125753,São Pedro do Iguaçu,-0.7211,-0.956,0,Fluxo regular
+4125803,São Pedro do Ivaí,-0.017,-0.7894,0,Fluxo regular
+4125902,São Pedro do Paraná,2.6302,-1.0057,1,Defasagem de idade
+4126009,São Sebastião da Amoreira,-0.4361,0.997,0,Fluxo regular
+4126108,São Tomé,-1.2238,-0.7694,0,Fluxo regular
+4126207,Sapopema,3.4634,-2.3525,1,Defasagem de idade
+4126256,Sarandi,2.4347,-0.8812,1,Defasagem de idade
+4126272,Saudade do Iguaçu,-2.0269,0.5616,0,Fluxo regular
+4126306,Sengés,-0.6739,-0.6324,0,Fluxo regular
+4126355,Serranópolis do Iguaçu,-2.144,-0.4316,0,Fluxo regular
+4126405,Sertaneja,0.7222,-1.4509,1,Defasagem de idade
+4126504,Sertanópolis,2.9091,-0.1017,1,Defasagem de idade
+4126603,Siqueira Campos,1.1255,-0.4139,1,Defasagem de idade
+4126652,Sulina,-1.8488,0.1522,0,Fluxo regular
+4126678,Tamarana,7.3897,-2.8199,1,Defasagem de idade
+4126702,Tamboara,-0.9978,0.1518,0,Fluxo regular
+4126801,Tapejara,-1.6547,0.0633,0,Fluxo regular
+4126900,Tapira,-0.4319,-0.7184,0,Fluxo regular
+4127007,Teixeira Soares,0.2373,1.7993,2,Reprovação e abandono no fim da trajetória
+4127106,Telêmaco Borba,-0.6564,0.6946,0,Fluxo regular
+4127205,Terra Boa,-1.4024,-0.7075,0,Fluxo regular
+4127304,Terra Rica,1.7989,1.7777,2,Reprovação e abandono no fim da trajetória
+4127403,Terra Roxa,0.0059,-1.172,0,Fluxo regular
+4127502,Tibagi,2.1913,-1.0132,1,Defasagem de idade
+4127601,Tijucas do Sul,3.2026,6.3412,2,Reprovação e abandono no fim da trajetória
+4127700,Toledo,-2.0007,-0.1576,0,Fluxo regular
+4127809,Tomazina,-0.6873,-1.1413,0,Fluxo regular
+4127858,Três Barras do Paraná,-0.6996,3.3042,2,Reprovação e abandono no fim da trajetória
+4127882,Tunas do Paraná,-0.2173,-0.8159,0,Fluxo regular
+4127908,Tuneiras do Oeste,-1.8824,-0.049,0,Fluxo regular
+4127957,Tupãssi,-1.0965,-0.764,0,Fluxo regular
+4127965,Turvo,0.9711,-1.3128,1,Defasagem de idade
+4128005,Ubiratã,-1.5387,-0.0707,0,Fluxo regular
+4128104,Umuarama,-0.0312,-0.2891,0,Fluxo regular
+4128203,União da Vitória,-0.3092,0.891,0,Fluxo regular
+4128302,Uniflor,0.1951,-1.1777,1,Defasagem de idade
+4128401,Uraí,0.7565,-0.2089,1,Defasagem de idade
+4128500,Wenceslau Braz,0.4355,-1.3296,1,Defasagem de idade
+4128534,Ventania,0.9551,-0.6186,1,Defasagem de idade
+4128559,Vera Cruz do Oeste,-0.5895,-0.5817,0,Fluxo regular
+4128609,Verê,-2.8706,-0.0115,0,Fluxo regular
+4128625,Alto Paraíso,-0.1614,-1.0447,0,Fluxo regular
+4128633,Doutor Ulysses,-1.1438,0.7512,0,Fluxo regular
+4128658,Virmond,1.6494,-0.5634,1,Defasagem de idade
+4128708,Vitorino,-1.9506,-0.221,0,Fluxo regular
+4128807,Xambrê,-0.2993,-0.4831,0,Fluxo regular

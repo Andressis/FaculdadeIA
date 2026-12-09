@@ -1,0 +1,27 @@
+Base 2025: 399 municípios; valores ausentes: 0
+Variância explicada PC1..PC3: [0.389 0.222 0.132] | acumulada PC1+PC2: 0.611
+Métricas por K:
+ K  silhueta  davies_bouldin  calinski_harabasz  estabilidade  estabilidade_dp  menor_grupo
+ 2     0.306           1.575            135.259         0.822            0.103          132
+ 3     0.271           1.521            112.343         0.701            0.151           51
+ 4     0.263           1.401            102.000         0.636            0.163           20
+ 5     0.194           1.388             99.418         0.664            0.176           21
+ 6     0.204           1.344             95.626         0.764            0.131           16
+ 7     0.204           1.349             91.101         0.749            0.099           16
+ 8     0.201           1.375             85.530         0.710            0.096           15
+K=3: silhueta 0.272; tamanhos [224, 124, 51]
+       n_municipios  reprov_ai  reprov_af  reprov_med  aband_med  dist_ai  dist_af  dist_med
+grupo                                                                                       
+0               224       0.47       0.22        0.60       0.19     4.13     6.34      7.30
+1               124       2.40       0.25        0.64       0.28    10.60    12.40     12.10
+2                51       1.67       1.37        2.86       0.64     6.89    10.02     10.88
+Holdout 80/20: silhueta treino 0.253 | teste 0.228 | concordância (ARI) 0.84
+  casos de teste que caem no mesmo grupo do modelo completo: 91.2%
+Bootstrap: ARI médio 0.70 (+/- 0.15)
+Ward: silhueta 0.166 | ARI vs K-Means 0.23
+Outro ano (2024): 74.4% dos municípios caem no mesmo grupo de 2025; silhueta 0.263
+Alerta de fronteira (margem < 15%): 70 municípios; permanecem no mesmo grupo em 2024: 48.6% (fronteira) x 79.9% (demais)
+Sementes: ARI médio 0.994 | mínimo 0.930 (20 sementes)
+
+Arquivos salvos em: D:\Faculdade\Faculdade\saida
+Leia primeiro: saida/LEIA-ME.txt (explica cada arquivo e cada termo)

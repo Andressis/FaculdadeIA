@@ -1,73 +1,203 @@
-﻿LEIA-ME - O QUE É CADA ARQUIVO E CADA TERMO
-==========================================
-Projeto: perfis de fluxo escolar dos municípios do PR (dados do INEP, ano 2025).
+﻿╔══════════════════════════════════════════════════════════════════════════════════════╗
+║                                                                                      ║
+║                                       LEIA-ME                                        ║
+║                     Perfis de fluxo escolar dos municípios do PR                     ║
+║                    Dados do INEP · ano 2025 · comparação com 2024                    ║
+║                                                                                      ║
+╚══════════════════════════════════════════════════════════════════════════════════════╝
 
-ARQUIVOS GERADOS (nesta pasta)
-------------------------------
-FIGURAS (geradas porque GERAR_FIGURAS = True no topo do script)
-fig1_silhueta_por_k.png ... silhueta para cada número de grupos K (quanto maior, mais separados os grupos).
-fig2_pca_grupos.png ....... mapa dos municípios nos 2 eixos do PCA, coloridos por grupo; o "X" é o centro de cada grupo.
-fig3_perfil_grupos.png .... média (%) de cada indicador em cada grupo, comparada com a média do PR (traço preto).
+Este arquivo explica cada arquivo gerado nesta pasta e cada termo técnico usado no
+projeto.
 
-DADOS DAS FIGURAS (para montar seus próprios gráficos)
-dados_grafico_silhueta_por_k.csv ........ K e silhueta: gráfico de linha "quantos grupos?" (quanto maior a silhueta, mais separados os grupos).
-dados_grafico_mapa_pca_municipios.csv ... PC1, PC2, grupo e persona de cada município: gráfico de dispersão (mapa dos municípios).
-dados_grafico_mapa_pca_centros.csv ...... PC1 e PC2 do centro de cada grupo: os "X" do mapa.
-dados_grafico_perfil_grupos_zscore.csv .. desvio de cada indicador em relação à média do estado, por grupo (acima de 0 = mais alto que a média): gráfico de barras.
 
-municipios_PR_2025_com_grupo.csv ... a lista dos municípios com os 7 indicadores, o número do grupo e o nome (persona).
-perfil_grupos_medias.csv ....... média dos 7 indicadores em cada grupo (em %), com o número de municípios.
-perfil_grupos_desvios.csv ...... desvio padrão dos indicadores em cada grupo (quanto os municípios do grupo variam entre si).
-resultados_testes.csv .......... todas as medidas de qualidade e de teste do modelo (ver glossário abaixo).
-casos_teste_holdout.csv ........ os municípios usados no teste 80/20 e o grupo atribuído a cada um.
-comparacao_anos.csv ............ grupo de cada município em 2025 e em 2024.
-medias_por_ano.csv ............. média de cada indicador nos dois anos.
-pca_cargas.csv ................. quanto cada indicador pesa nos dois eixos do mapa (fig2).
-base_PR_2025.csv ................ a base limpa usada pelo modelo (antes dos grupos).
-modelo_kmeans.json ............. o modelo treinado (usado no modo --classificar).
+1. COMO USAR
+────────────────────────────────────────────────────────────────────────────────────────
 
-OS 7 INDICADORES (todos em %, rede pública, urbana + rural)
------------------------------------------------------------
-Reprovação: % de alunos reprovados no fim do ano (anos iniciais, anos finais e ensino médio).
-Abandono (ensino médio): % de alunos que abandonaram a escola durante o ano.
-Distorção idade-série: % de alunos com 2 anos ou mais de atraso em relação à idade esperada para a série.
+  ▸ Instalar as bibliotecas
 
-OS 3 GRUPOS (PERSONAS)
-----------------------
-Grupo 0: Fluxo regular
-    Menor reprovação e menor distorção idade-série em todas as etapas.
-Grupo 1: Defasagem de idade
-    Maior distorção idade-série (muitos alunos com idade acima da esperada para a série); reprovação baixa nos anos finais e no médio.
-Grupo 2: Reprovação e abandono no fim da trajetória
-    Maiores reprovações nos anos finais e no ensino médio e maior abandono no médio; distorção intermediária.
+    python -m pip install pandas numpy scikit-learn matplotlib openpyxl
 
-GLOSSÁRIO
----------
-Clusterização / agrupamento: técnica de IA que junta itens parecidos em grupos, sem que ninguém diga antes a resposta certa
-    (aprendizado não supervisionado).
-K-Means: o algoritmo usado. Ele escolhe K "centros" e coloca cada município no grupo do centro mais próximo, ajustando os centros até estabilizar.
-K: número de grupos. Aqui, K = 3.
-Centro (centroide): o perfil médio de um grupo. É o "X" do gráfico fig2.
-Padronização (z-score): transformar cada indicador para média 0 e desvio padrão 1, para que indicadores com valores grandes (distorção)
-    não pesem mais que os pequenos (abandono).
-PCA (análise de componentes principais): resume os 7 indicadores em 2 eixos para dar para desenhar o mapa. Não muda os grupos, só a visualização.
-Variância explicada: quanto da informação original os 2 eixos do mapa guardam (aqui, 61%).
-Coeficiente de silhueta: de -1 a 1, mede se os municípios estão bem encaixados em seu grupo e longe dos outros.
-    Perto de 1 = grupos bem separados. Abaixo de 0,3 = grupos que se sobrepõem. Aqui, 0,27 (grupos que se sobrepõem).
-Holdout 80/20: o modelo é treinado com 80% dos municípios e testado nos 20% que ele nunca viu.
-Bootstrap (reamostragem): repetir o treino 50 vezes com amostras sorteadas, para ver se os grupos mudam muito por acaso.
-ARI (índice de Rand ajustado): mede se dois agrupamentos formam os mesmos grupos. 1 = idênticos; perto de 0 = sem relação.
-Agrupamento hierárquico (Ward): outro algoritmo, usado só para comparar com o K-Means.
-Margem / caso de fronteira: diferença entre a distância ao grupo mais próximo e ao segundo mais próximo. Margem menor que 15%
-    significa que o município está entre dois grupos (menos estável).
-Atípico: município muito distante do centro do seu grupo (mais que 95% dos municípios do PR); a classificação é menos confiável.
+  ▸ Treinar o modelo e gerar todos os arquivos
 
-MODO "CLASSIFICAR NA HORA"
--------------------------
-python projeto_av3_clusterizacao.py --classificar novos_municipios_exemplo.xlsx
-Lê um arquivo com municípios novos (nome + os 7 indicadores), classifica cada um e gera a planilha
-saida/classificacao_novos_municipios.xlsx (abas: Resultado, Legenda, Perfil dos grupos).
+    python projeto_av3_clusterizacao.py
 
-AVISO
------
-Os grupos servem para explorar e organizar a análise. Não devem ser usados para ranquear, punir ou distribuir recursos automaticamente.
+  ▸ Consultar o grupo de um município
+
+    python projeto_av3_clusterizacao.py --consultar "Londrina"
+
+  ▸ Classificar municípios novos
+
+    python projeto_av3_clusterizacao.py --classificar DadosExel/novos_municipios_exemplo.xlsx
+
+    Lê um arquivo com municípios novos (nome + os 7 indicadores), classifica cada um e
+    gera a planilha saida/classificacao_novos_municipios.xlsx, com as abas Resultado,
+    Legenda e Perfil dos grupos.
+
+
+2. ARQUIVOS GERADOS
+────────────────────────────────────────────────────────────────────────────────────────
+
+  ▸ Figuras
+
+    fig1_escolha_de_k.png                   Três métricas (silhueta, Davies-Bouldin,
+                                            estabilidade) para cada número de grupos K.
+    fig2_pca_grupos.png                     Mapa dos municípios nos 2 eixos do PCA,
+                                            coloridos por grupo, com elipses (70% do
+                                            grupo) e, ao lado, as setas que mostram o
+                                            peso de cada indicador nos eixos.
+    fig3_perfil_grupos.png                  Tabela colorida: número = média do grupo
+                                            (%); cor = afastamento da média do PR.
+
+    As figuras saem em tema escuro nesta pasta e em tema claro (para relatório e
+    impressão) na pasta claro/.
+
+  ▸ Dados das figuras (para montar seus próprios gráficos)
+
+    dados_grafico_metricas_por_k.csv        Para cada K: silhueta, Davies-Bouldin,
+                                            Calinski-Harabasz, estabilidade e tamanho do
+                                            menor grupo.
+    dados_grafico_mapa_pca_municipios.csv   PC1, PC2, grupo e persona de cada município
+                                            (o mapa da fig2).
+    dados_grafico_mapa_pca_centros.csv      PC1 e PC2 do centro de cada grupo (os
+                                            círculos grandes do mapa).
+    dados_grafico_perfil_grupos_zscore.csv  Desvio de cada indicador em relação à média
+                                            do estado, por grupo (acima de 0 = mais alto
+                                            que a média). São as cores da fig3.
+
+  ▸ Resultados do modelo
+
+    municipios_PR_2025_com_grupo.csv        Lista dos municípios com os 7 indicadores, o
+                                            número do grupo e o nome (persona).
+    perfil_grupos_medias.csv                Média dos 7 indicadores em cada grupo (em
+                                            %), com o número de municípios.
+    perfil_grupos_desvios.csv               Desvio padrão dos indicadores em cada grupo
+                                            (quanto os municípios do grupo variam entre
+                                            si).
+    resultados_testes.csv                   Todas as medidas de qualidade e de teste do
+                                            modelo (veja o glossário).
+    casos_teste_holdout.csv                 Os municípios usados no teste 80/20 e o
+                                            grupo atribuído a cada um.
+    comparacao_anos.csv                     Grupo de cada município em 2025 e em 2024.
+    medias_por_ano.csv                      Média de cada indicador nos dois anos.
+    pca_cargas.csv                          Quanto cada indicador pesa nos dois eixos do
+                                            mapa (fig2).
+    base_PR_2025.csv                        A base limpa usada pelo modelo (antes dos
+                                            grupos).
+    modelo_kmeans.json                      O modelo treinado, usado no modo
+                                            --classificar.
+
+
+3. OS 7 INDICADORES
+────────────────────────────────────────────────────────────────────────────────────────
+    Todos em %, rede pública, urbana + rural.
+
+    Reprovação                % de alunos reprovados no fim do ano (anos iniciais, anos
+                              finais e ensino médio).
+    Abandono (ensino médio)   % de alunos que abandonaram a escola durante o ano.
+    Distorção idade-série     % de alunos com 2 anos ou mais de atraso em relação à
+                              idade esperada para a série.
+
+
+4. OS 3 GRUPOS (PERSONAS)
+────────────────────────────────────────────────────────────────────────────────────────
+    Grupo 0 · Fluxo regular
+        Menor reprovação e menor distorção idade-série em todas as etapas.
+
+    Grupo 1 · Defasagem de idade
+        Maior distorção idade-série (muitos alunos com idade acima da esperada para a
+        série); reprovação baixa nos anos finais e no médio.
+
+    Grupo 2 · Reprovação e abandono no fim da trajetória
+        Maiores reprovações nos anos finais e no ensino médio e maior abandono no médio;
+        distorção intermediária.
+
+
+5. GLOSSÁRIO
+────────────────────────────────────────────────────────────────────────────────────────
+    Clusterização / agrupamento
+        Técnica de IA que junta itens parecidos em grupos, sem que ninguém diga antes a
+        resposta certa (aprendizado não supervisionado).
+
+    K-Means
+        O algoritmo usado. Ele escolhe K "centros" e coloca cada município no grupo do
+        centro mais próximo, ajustando os centros até estabilizar.
+
+    K
+        Número de grupos. Aqui, K = 3.
+
+    Centro (centroide)
+        O perfil médio de um grupo. É o círculo grande do gráfico fig2.
+
+    Padronização (z-score)
+        Transformar cada indicador para média 0 e desvio padrão 1, para que indicadores
+        com valores grandes (distorção) não pesem mais que os pequenos (abandono).
+
+    PCA (análise de componentes principais)
+        Resume os 7 indicadores em 2 eixos para dar para desenhar o mapa. Não muda os
+        grupos, só a visualização.
+
+    Variância explicada
+        Quanto da informação original os 2 eixos do mapa guardam. Aqui, 61%.
+
+    Coeficiente de silhueta
+        De -1 a 1, mede se os municípios estão bem encaixados em seu grupo e longe dos
+        outros. Perto de 1 = grupos bem separados; abaixo de 0,3 = grupos que se
+        sobrepõem. Aqui, 0,27 (grupos que se sobrepõem).
+
+    Holdout 80/20
+        O modelo é treinado com 80% dos municípios e testado nos 20% que ele nunca viu.
+
+    Bootstrap (reamostragem)
+        Repetir o treino 50 vezes com amostras sorteadas, para ver se os grupos mudam
+        muito por acaso.
+
+    ARI (índice de Rand ajustado)
+        Mede se dois agrupamentos formam os mesmos grupos. 1 = idênticos; perto de 0 =
+        sem relação.
+
+    Agrupamento hierárquico (Ward)
+        Outro algoritmo, usado só para comparar com o K-Means.
+
+    Davies-Bouldin
+        Compara o tamanho dos grupos com a distância entre eles. Quanto menor, melhor.
+
+    Calinski-Harabasz
+        Razão entre a separação dos grupos e a dispersão dentro deles. Quanto maior,
+        melhor.
+
+    Sementes aleatórias
+        O K-Means começa de pontos sorteados; repetir com 20 sementes mostra se o
+        resultado depende do sorteio.
+
+    Margem / caso de fronteira
+        Diferença entre a distância ao grupo mais próximo e ao segundo mais próximo.
+        Margem menor que 15% significa que o município está entre dois grupos (menos
+        estável).
+
+    Atípico
+        Município muito distante do centro do seu grupo (mais que 95% dos municípios do
+        PR); a classificação é menos confiável.
+
+
+6. LIMITAÇÕES
+────────────────────────────────────────────────────────────────────────────────────────
+    Escolha de K
+        As métricas (silhueta, Calinski-Harabasz, estabilidade) favorecem K = 2. K = 3
+        foi escolhido por separar perfis de problema diferentes; veja
+        fig1_escolha_de_k.png e resultados_testes.csv.
+
+    Estrutura fraca
+        Com silhueta abaixo de 0,3, os grupos são faixas de um contínuo, não grupos bem
+        separados.
+
+    Municípios pequenos
+        Com poucos alunos, uma única reprovação muda muito o percentual. Os arquivos
+        usados só trazem taxas (sem número de matrículas), então o modelo trata todos os
+        municípios com o mesmo peso. Para ponderar seria preciso juntar as matrículas do
+        Censo Escolar.
+
+
+7. AVISO
+────────────────────────────────────────────────────────────────────────────────────────
+    Os grupos servem para explorar e organizar a análise. Não devem ser usados para
+    ranquear, punir ou distribuir recursos automaticamente.

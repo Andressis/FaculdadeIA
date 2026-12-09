@@ -1,11 +1,32 @@
 ﻿Teste,Medida,Resultado,Observação
 Escolha de K,Silhueta K=2,0.306,"Quanto maior, melhor (máx. 1)"
+Escolha de K,Davies-Bouldin K=2,1.575,"Quanto menor, melhor"
+Escolha de K,Calinski-Harabasz K=2,135.3,"Quanto maior, melhor"
+Escolha de K,Estabilidade bootstrap (ARI) K=2,0.82,"desvio 0.10; quanto maior, melhor"
 Escolha de K,Silhueta K=3,0.271,"Quanto maior, melhor (máx. 1)"
+Escolha de K,Davies-Bouldin K=3,1.521,"Quanto menor, melhor"
+Escolha de K,Calinski-Harabasz K=3,112.3,"Quanto maior, melhor"
+Escolha de K,Estabilidade bootstrap (ARI) K=3,0.7,"desvio 0.15; quanto maior, melhor"
 Escolha de K,Silhueta K=4,0.263,"Quanto maior, melhor (máx. 1)"
+Escolha de K,Davies-Bouldin K=4,1.401,"Quanto menor, melhor"
+Escolha de K,Calinski-Harabasz K=4,102.0,"Quanto maior, melhor"
+Escolha de K,Estabilidade bootstrap (ARI) K=4,0.64,"desvio 0.16; quanto maior, melhor"
 Escolha de K,Silhueta K=5,0.194,"Quanto maior, melhor (máx. 1)"
+Escolha de K,Davies-Bouldin K=5,1.388,"Quanto menor, melhor"
+Escolha de K,Calinski-Harabasz K=5,99.4,"Quanto maior, melhor"
+Escolha de K,Estabilidade bootstrap (ARI) K=5,0.66,"desvio 0.18; quanto maior, melhor"
 Escolha de K,Silhueta K=6,0.204,"Quanto maior, melhor (máx. 1)"
+Escolha de K,Davies-Bouldin K=6,1.344,"Quanto menor, melhor"
+Escolha de K,Calinski-Harabasz K=6,95.6,"Quanto maior, melhor"
+Escolha de K,Estabilidade bootstrap (ARI) K=6,0.76,"desvio 0.13; quanto maior, melhor"
 Escolha de K,Silhueta K=7,0.204,"Quanto maior, melhor (máx. 1)"
+Escolha de K,Davies-Bouldin K=7,1.349,"Quanto menor, melhor"
+Escolha de K,Calinski-Harabasz K=7,91.1,"Quanto maior, melhor"
+Escolha de K,Estabilidade bootstrap (ARI) K=7,0.75,"desvio 0.10; quanto maior, melhor"
 Escolha de K,Silhueta K=8,0.201,"Quanto maior, melhor (máx. 1)"
+Escolha de K,Davies-Bouldin K=8,1.375,"Quanto menor, melhor"
+Escolha de K,Calinski-Harabasz K=8,85.5,"Quanto maior, melhor"
+Escolha de K,Estabilidade bootstrap (ARI) K=8,0.71,"desvio 0.10; quanto maior, melhor"
 Modelo final,Silhueta K=3 (todos os municípios),0.272,Separação moderada/baixa: perfis se sobrepõem
 Modelo final,Variância explicada PC1+PC2,0.611,Parte da informação fica fora do gráfico 2D
 Teste 1 - holdout 80/20,% dos municípios de teste no mesmo grupo do modelo completo,0.912,Cada caso está em casos_teste_holdout.csv
@@ -20,3 +41,5 @@ Teste 4 - outro ano (2024),Silhueta dos municípios de outro ano nos grupos,0.26
 Teste 5 - alerta de fronteira,Municípios sinalizados como fronteira (margem < 15%),70.0,17.5% dos municípios
 Teste 5 - alerta de fronteira,% no mesmo grupo em 2024: casos de fronteira,0.486,Menos estáveis: o alerta faz sentido
 Teste 5 - alerta de fronteira,% no mesmo grupo em 2024: demais casos,0.799,Comparar com a linha acima
+Teste 6 - sementes aleatórias (20),ARI médio vs modelo final,0.994,1 = sempre os mesmos grupos
+Teste 6 - sementes aleatórias (20),ARI mínimo vs modelo final,0.93,Pior caso entre as 20 sementes

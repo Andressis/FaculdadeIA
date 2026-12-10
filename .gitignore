@@ -1,1 +1,3 @@
 Erros/
+__pycache__/
+*.pyc
